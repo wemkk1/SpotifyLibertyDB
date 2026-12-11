@@ -1,61 +1,26 @@
 # SpotifyLibertyDB
 
-Централизованная база проверенных сопоставлений **Spotify Track ID → источник оригинального аудио** для расширения [SpotifyLiberty](https://github.com/wemkk1/SpotifyLiberty).
+Централизованная база проверенных сопоставлений **Spotify Track ID → источник оригинального аудио** (`schemaVersion: 2`, без сторонних YM/Yandex ID в рабочей базе) для расширения [SpotifyLiberty](https://github.com/wemkk1/SpotifyLiberty).
 
-## Статистика последней сборки (`2026-12-11T18:54:44.093Z`)
+## Статистика (`2026-12-11T20:13:19.943Z`)
 
 | Показатель | Количество |
 |---|---|
-| Исходных записей (YM Liberty DB) | 1508 |
+| Исходных записей при конвертации | 1508 |
 | Подтверждённых сопоставлений (исходных треков) | 1420 |
 | Активных проверенных Spotify Track ID в `list.json` | 1599 |
 | Неоднозначных кандидатов (`unmatched.json`) | 70 |
 | Не найдено в каталоге Spotify (`unmatched.json`) | 18 |
 | Ошибок обработки | 0 |
 
-## Файлы репозитория
+## Формат `list.json` (`schemaVersion: 2`)
 
-- **`list.json`** — версионированный индекс активных проверенных замен (`schemaVersion: 1`), ключом выступает проверенный 22-символьный `spotifyTrackId`. Если одной оригинальной записи соответствует несколько проверенных релизов в Spotify (например, сингл и альбом), каждый `spotifyTrackId` представлен отдельным ключом для однозначного поиска за O(1).
-- **`unmatched.json`** — неоднозначные совпадения (с кандидатами и причинами для ручного подтверждения), ненайденные треки и ошибки.
+- Основной индекс — `tracks["<spotifyTrackId>"]`.
+- Поле `sources` содержит массив доступных вариантов качества (`format`, `bitrateKbps`, `sampleRateHz`, `qualityTier`, `confirmed`). Параметры битрейта и частоты указываются только при фактической проверке заголовков; для непроверенных файлов `confirmed: false`.
+- Необязательное поле `lyrics` поддерживает `{ url, format: "lrc" | "json" | "text", offsetMs }` для текстов, синхронизированных с оригинальной записью.
+- Промежуточные ID исходных каталогов используются только на этапе конвертации (`scripts/convert-ym-db.mjs`) и не хранятся в рабочей базе.
 
-## Формат записи в `list.json`
+## Атрибуция и лицензия
 
-```json
-{
-  "schemaVersion": 1,
-  "dbName": "SpotifyLibertyDB",
-  "generatedAt": "2026-12-11T19:00:00.000Z",
-  "tracks": {
-    "5p2uCis4ErCQcVJbSXYnw9": {
-      "spotifyTrackId": "5p2uCis4ErCQcVJbSXYnw9",
-      "spotifyUri": "spotify:track:5p2uCis4ErCQcVJbSXYnw9",
-      "yandexTrackId": "48591491",
-      "title": "ЧП",
-      "artists": ["Баста", "GUF"],
-      "album": "Баста / Гуф",
-      "version": "Оригинал",
-      "durationMs": 315173,
-      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/48591491.mp3",
-      "origin": "ym-liberty-db",
-      "verification": {
-        "status": "verified",
-        "score": 1,
-        "checkedAt": "...",
-        "reason": "Проверено (100%): точное название; исполнители совпадают; Δt=0с"
-      }
-    }
-  }
-}
-```
-
-## Происхождение данных и лицензия
-
-- Репозиторий содержит только метаданные и ссылки на источники аудио (сами аудиофайлы в репозитории не хранятся).
-- Исходный каталог ссылок и Yandex Track ID: [gagayhhad-tech/ym-liberty-db](https://github.com/gagayhhad-tech/ym-liberty-db) (референс-клиент: [gagayhhad-tech/YandexMusicLiberty](https://github.com/gagayhhad-tech/YandexMusicLiberty), MIT License).
-- Сопоставление со Spotify выполнено по фактическим метаданным (название, исполнители с учётом транслитерации, различия версий original/remix/live/remaster/clean/explicit, длительность и повторная проверка существования ID в каталоге Spotify).
-
-## Порядок обновления
-
-1. Обновите метаданные новых записей из `ym-liberty-db/list.json`.
-2. Выполните пакетную проверку Spotify Track ID (с сохранением прогресса и проверкой версий).
-3. Перегенерируйте `list.json` и `unmatched.json`, убедитесь в отсутствии секретов и опубликуйте коммит в ветку `main`.
+- Репозиторий содержит только метаданные и ссылки на источники аудио.
+- Атрибуция исходного каталога: [gagayhhad-tech/ym-liberty-db](https://github.com/gagayhhad-tech/ym-liberty-db) / [gagayhhad-tech/YandexMusicLiberty](https://github.com/gagayhhad-tech/YandexMusicLiberty) (MIT License).

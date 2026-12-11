@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "dbName": "SpotifyLibertyDB-Unmatched",
-  "generatedAt": "2026-12-11T18:54:44.093Z",
+  "generatedAt": "2026-12-11T20:13:19.943Z",
   "stats": {
     "ambiguous": 70,
     "notFound": 18,
@@ -9,7 +9,6 @@
   },
   "ambiguous": [
     {
-      "yandexTrackId": "36142276",
       "title": "Ой!",
       "artists": [
         "Kunteynir",
@@ -41,7 +40,6 @@
       ]
     },
     {
-      "yandexTrackId": "36161917",
       "title": "К солнцу",
       "artists": [
         "Kunteynir",
@@ -75,7 +73,6 @@
       ]
     },
     {
-      "yandexTrackId": "38563412",
       "title": "Холодные Ребра",
       "artists": [
         "GONE.Fludd"
@@ -121,7 +118,6 @@
       ]
     },
     {
-      "yandexTrackId": "40254858",
       "title": "Сегодня воскресенье",
       "artists": [
         "ШАРЫ"
@@ -151,7 +147,6 @@
       ]
     },
     {
-      "yandexTrackId": "43707489",
       "title": "Яд",
       "artists": [
         "Стереополина"
@@ -195,7 +190,6 @@
       ]
     },
     {
-      "yandexTrackId": "45551598",
       "title": "К****н",
       "artists": [
         "Не будите спящих"
@@ -225,7 +219,6 @@
       ]
     },
     {
-      "yandexTrackId": "45564126",
       "title": "Дым – мой круговорот",
       "artists": [
         "StaFFорд63"
@@ -286,7 +279,6 @@
       ]
     },
     {
-      "yandexTrackId": "48591459",
       "title": "Пуля на вылет",
       "artists": [
         "N1NT3ND0",
@@ -333,7 +325,6 @@
       ]
     },
     {
-      "yandexTrackId": "48591466",
       "title": "ЧП",
       "artists": [
         "N1NT3ND0"
@@ -363,7 +354,6 @@
       ]
     },
     {
-      "yandexTrackId": "50400502",
       "title": "Амфетовитаминовая война",
       "artists": [
         "МУККА"
@@ -393,7 +383,6 @@
       ]
     },
     {
-      "yandexTrackId": "50400506",
       "title": "Девочка с каре",
       "artists": [
         "МУККА"
@@ -466,7 +455,6 @@
       ]
     },
     {
-      "yandexTrackId": "52765480",
       "title": "Surname",
       "artists": [
         "Big Baby Tape"
@@ -510,7 +498,6 @@
       ]
     },
     {
-      "yandexTrackId": "52765483",
       "title": "Brigada",
       "artists": [
         "Big Baby Tape"
@@ -582,7 +569,6 @@
       ]
     },
     {
-      "yandexTrackId": "53223217",
       "title": "Никотин",
       "artists": [
         "Ганвест",
@@ -614,7 +600,6 @@
       ]
     },
     {
-      "yandexTrackId": "53586382",
       "title": "Блант дую",
       "artists": [
         "YUNG TRAPPA"
@@ -644,7 +629,6 @@
       ]
     },
     {
-      "yandexTrackId": "53685461",
       "title": "Theraflu (Freestyle)",
       "artists": [
         "YUNG TRAPPA"
@@ -674,7 +658,6 @@
       ]
     },
     {
-      "yandexTrackId": "63934931",
       "title": "BFF",
       "artists": [
         "Lovesomemama",
@@ -706,7 +689,6 @@
       ]
     },
     {
-      "yandexTrackId": "66501221",
       "title": "cyberpunk",
       "artists": [
         "plagueinside",
@@ -738,7 +720,6 @@
       ]
     },
     {
-      "yandexTrackId": "66668868",
       "title": "КАК ДЕЛИШКИ  [Guitar by ANTON BENDER]",
       "artists": [
         "GONE.Fludd"
@@ -769,7 +750,6 @@
       ]
     },
     {
-      "yandexTrackId": "68074224",
       "title": "Не прут колёса",
       "artists": [
         "Kunteynir"
@@ -813,7 +793,6 @@
       ]
     },
     {
-      "yandexTrackId": "68074242",
       "title": "Горько",
       "artists": [
         "Kunteynir",
@@ -859,7 +838,6 @@
       ]
     },
     {
-      "yandexTrackId": "70691077",
       "title": "Голодный пёс",
       "artists": [
         "SEEMEE",
@@ -906,7 +884,6 @@
       ]
     },
     {
-      "yandexTrackId": "72063039",
       "title": "ХОТБОКС",
       "artists": [
         "SODA LUV"
@@ -936,7 +913,6 @@
       ]
     },
     {
-      "yandexTrackId": "77143804",
       "title": "Дегенерат",
       "artists": [
         "Джарахов",
@@ -982,7 +958,6 @@
       ]
     },
     {
-      "yandexTrackId": "77381045",
       "title": "ПОЛНЫЙ ГАЗ",
       "artists": [
         "Big Russian Boss"
@@ -1012,7 +987,6 @@
       ]
     },
     {
-      "yandexTrackId": "78489534",
       "title": "Солнце",
       "artists": [
         "Слава КПСС"
@@ -1042,7 +1016,6 @@
       ]
     },
     {
-      "yandexTrackId": "85971524",
       "title": "WINDOWS",
       "artists": [
         "SEEMEE",
@@ -1074,7 +1047,6 @@
       ]
     },
     {
-      "yandexTrackId": "85971535",
       "title": "Битбокс",
       "artists": [
         "SEEMEE",
@@ -1120,7 +1092,6 @@
       ]
     },
     {
-      "yandexTrackId": "90199334",
       "title": "No Pasarán  Pt. 2",
       "artists": [
         "Santiz"
@@ -1164,7 +1135,6 @@
       ]
     },
     {
-      "yandexTrackId": "90841991",
       "title": "Jump!",
       "artists": [
         "Lida"
@@ -1194,7 +1164,6 @@
       ]
     },
     {
-      "yandexTrackId": "93401053",
       "title": "Я е**л в рот",
       "artists": [
         "Паша Техник"
@@ -1238,7 +1207,6 @@
       ]
     },
     {
-      "yandexTrackId": "103844893",
       "title": "GLO",
       "artists": [
         "Scally Milano"
@@ -1312,7 +1280,6 @@
       ]
     },
     {
-      "yandexTrackId": "104242342",
       "title": "ТГК",
       "artists": [
         "OG Buda"
@@ -1342,7 +1309,6 @@
       ]
     },
     {
-      "yandexTrackId": "106574623",
       "title": "Beggin",
       "artists": [
         "Maladoy Prince"
@@ -1372,7 +1338,6 @@
       ]
     },
     {
-      "yandexTrackId": "109990530",
       "title": "Двигай Жопой",
       "artists": [
         "Scally Milano"
@@ -1430,7 +1395,6 @@
       ]
     },
     {
-      "yandexTrackId": "110023314",
       "title": "Твоего тепла",
       "artists": [
         "MAYOT",
@@ -1462,7 +1426,6 @@
       ]
     },
     {
-      "yandexTrackId": "110132825",
       "title": "юзаю твоё фото",
       "artists": [
         "morphy"
@@ -1506,7 +1469,6 @@
       ]
     },
     {
-      "yandexTrackId": "110263534",
       "title": "Романтично",
       "artists": [
         "uglystephan"
@@ -1564,7 +1526,6 @@
       ]
     },
     {
-      "yandexTrackId": "111618481",
       "title": "Не легко",
       "artists": [
         "Whole Lotta Swag"
@@ -1636,7 +1597,6 @@
       ]
     },
     {
-      "yandexTrackId": "114603431",
       "title": "12 лет назад",
       "artists": [
         "inownlove",
@@ -1668,7 +1628,6 @@
       ]
     },
     {
-      "yandexTrackId": "117786975",
       "title": "2033 (prod. by cliqueforce, adow, 3kmydiorbag)",
       "artists": [
         "Heronwater"
@@ -1712,7 +1671,6 @@
       ]
     },
     {
-      "yandexTrackId": "119923186",
       "title": "Гикаю",
       "artists": [
         "OG Buda"
@@ -1757,7 +1715,6 @@
       ]
     },
     {
-      "yandexTrackId": "120805927",
       "title": "заправка (prod. by рэйчи)",
       "artists": [
         "madk1d"
@@ -1829,7 +1786,6 @@
       ]
     },
     {
-      "yandexTrackId": "125243454",
       "title": "Жестко",
       "artists": [
         "STED.D"
@@ -1873,7 +1829,6 @@
       ]
     },
     {
-      "yandexTrackId": "128027859",
       "title": "Рашн стайл",
       "artists": [
         "Предтрен"
@@ -1903,7 +1858,6 @@
       ]
     },
     {
-      "yandexTrackId": "132344542",
       "title": "OXIDE",
       "artists": [
         "dabbackwood"
@@ -1933,7 +1887,6 @@
       ]
     },
     {
-      "yandexTrackId": "134265216",
       "title": "ГНОМЫ",
       "artists": [
         "ЯМАУГЛИ",
@@ -1969,7 +1922,6 @@
       ]
     },
     {
-      "yandexTrackId": "134575495",
       "title": "Вверх, Вниз, Влево, Вправо (prod. Young & Rich)",
       "artists": [
         "Baby Melo"
@@ -2027,7 +1979,6 @@
       ]
     },
     {
-      "yandexTrackId": "137300017",
       "title": "так по***",
       "artists": [
         "madk1d"
@@ -2057,7 +2008,6 @@
       ]
     },
     {
-      "yandexTrackId": "137709368",
       "title": "Браги два бидона",
       "artists": [
         "GORILLA GLU",
@@ -2089,7 +2039,6 @@
       ]
     },
     {
-      "yandexTrackId": "137804024",
       "title": "С*кси Брюнетка",
       "artists": [
         "!nnoluvv"
@@ -2133,7 +2082,6 @@
       ]
     },
     {
-      "yandexTrackId": "137950219",
       "title": "Жаман",
       "artists": [
         "Santiz"
@@ -2177,7 +2125,6 @@
       ]
     },
     {
-      "yandexTrackId": "138412039",
       "title": "Футфетиш",
       "artists": [
         "OG Buda",
@@ -2209,7 +2156,6 @@
       ]
     },
     {
-      "yandexTrackId": "138413377",
       "title": "metallica",
       "artists": [
         "Kai Angel"
@@ -2239,7 +2185,6 @@
       ]
     },
     {
-      "yandexTrackId": "138891428",
       "title": "JUICE",
       "artists": [
         "CODE80"
@@ -2269,7 +2214,6 @@
       ]
     },
     {
-      "yandexTrackId": "138899089",
       "title": "дядя валера (prod. by burning vostok)",
       "artists": [
         "sqftyboy"
@@ -2299,7 +2243,6 @@
       ]
     },
     {
-      "yandexTrackId": "139671870",
       "title": "Тампоны!",
       "artists": [
         "КруЭлла"
@@ -2343,7 +2286,6 @@
       ]
     },
     {
-      "yandexTrackId": "143576327",
       "title": "Трэпим Утром",
       "artists": [
         "GORILLA GLU",
@@ -2375,7 +2317,6 @@
       ]
     },
     {
-      "yandexTrackId": "143576329",
       "title": "Зомби Апокалипсис",
       "artists": [
         "GORILLA GLU",
@@ -2422,7 +2363,6 @@
       ]
     },
     {
-      "yandexTrackId": "144530503",
       "title": "Ау",
       "artists": [
         "10AGE",
@@ -2496,7 +2436,6 @@
       ]
     },
     {
-      "yandexTrackId": "144622062",
       "title": "скидка",
       "artists": [
         "тёмный принц"
@@ -2540,7 +2479,6 @@
       ]
     },
     {
-      "yandexTrackId": "145536342",
       "title": "Я ЛЮБЛЮ",
       "artists": [
         "Heronwater"
@@ -2570,7 +2508,6 @@
       ]
     },
     {
-      "yandexTrackId": "145749448",
       "title": "К****н  2025",
       "artists": [
         "Не будите спящих"
@@ -2614,7 +2551,6 @@
       ]
     },
     {
-      "yandexTrackId": "146446626",
       "title": "Сделал себя сам",
       "artists": [
         "mapt0v"
@@ -2658,7 +2594,6 @@
       ]
     },
     {
-      "yandexTrackId": "148716901",
       "title": "На красном (Диана)",
       "artists": [
         "Платина"
@@ -2702,7 +2637,6 @@
       ]
     },
     {
-      "yandexTrackId": "148716953",
       "title": "О***** Круг",
       "artists": [
         "Платина"
@@ -2732,7 +2666,6 @@
       ]
     },
     {
-      "yandexTrackId": "148716984",
       "title": "Как первый раз",
       "artists": [
         "Платина"
@@ -2762,7 +2695,6 @@
       ]
     },
     {
-      "yandexTrackId": "148716988",
       "title": "На красном (Диана)",
       "artists": [
         "Платина"
@@ -2806,7 +2738,6 @@
       ]
     },
     {
-      "yandexTrackId": "149446018",
       "title": "Сонный паралич",
       "artists": [
         "Нефиг делать",
@@ -2865,7 +2796,6 @@
       ]
     },
     {
-      "yandexTrackId": "150988063",
       "title": "Sad Girl X",
       "artists": [
         "Sati Akura"
@@ -2897,7 +2827,6 @@
   ],
   "notFound": [
     {
-      "yandexTrackId": "36879868",
       "title": "Сквад",
       "artists": [
         "Kuznetsky Squad"
@@ -2911,7 +2840,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "42976442",
       "title": "Почти всегда",
       "artists": [
         "Kuznetsky Squad"
@@ -2925,7 +2853,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "45468214",
       "title": "Сид и Нэнси",
       "artists": [
         "Йорш"
@@ -2939,7 +2866,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "48591464",
       "title": "Буду на чеку",
       "artists": [
         "N1NT3ND0",
@@ -2954,7 +2880,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "53838987",
       "title": "На квартале",
       "artists": [
         "YUNG TRAPPA"
@@ -2968,7 +2893,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "84106658",
       "title": "артем каче",
       "artists": [
         "Саша Скул"
@@ -2982,7 +2906,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "109779400",
       "title": "Остановка",
       "artists": [
         "Voskresenskii"
@@ -2996,7 +2919,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "110058012",
       "title": "7Д",
       "artists": [
         "Ksenon",
@@ -3015,7 +2937,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "113964655",
       "title": "кетаминовая",
       "artists": [
         "morphy"
@@ -3029,7 +2950,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "119946332",
       "title": "Гимн Шпаны",
       "artists": [
         "Lida_stream",
@@ -3048,7 +2968,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "123214892",
       "title": "Ангел (Speed Up)",
       "artists": [
         "Юпи",
@@ -3063,7 +2982,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "123214893",
       "title": "Ангел (Slowed)",
       "artists": [
         "Юпи",
@@ -3078,7 +2996,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "125523427",
       "title": "ЛЮБИ МЕНЯ КАК",
       "artists": [
         "ТРОЕТОЧИЕ"
@@ -3092,7 +3009,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "135581791",
       "title": "Меф",
       "artists": [
         "Zqqwer",
@@ -3107,7 +3023,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "139083707",
       "title": "Сказки",
       "artists": [
         "PLUWG"
@@ -3121,7 +3036,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "146446628",
       "title": "Сделал себя сам (speed up)",
       "artists": [
         "mapt0v"
@@ -3135,7 +3049,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "146626890",
       "title": "Уухуу",
       "artists": [
         "Пошлая Молли",
@@ -3150,7 +3063,6 @@
       "reason": "Совпадений в каталоге Spotify не найдено"
     },
     {
-      "yandexTrackId": "148421462",
       "title": "водятся кошмары",
       "artists": [
         "rizza"
