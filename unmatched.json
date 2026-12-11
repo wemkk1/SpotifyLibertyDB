@@ -1,0 +1,3168 @@
+{
+  "schemaVersion": 1,
+  "dbName": "SpotifyLibertyDB-Unmatched",
+  "generatedAt": "2026-12-11T18:54:44.093Z",
+  "stats": {
+    "ambiguous": 70,
+    "notFound": 18,
+    "errors": 0
+  },
+  "ambiguous": [
+    {
+      "yandexTrackId": "36142276",
+      "title": "Ой!",
+      "artists": [
+        "Kunteynir",
+        "158"
+      ],
+      "album": "Блёвбургер",
+      "version": null,
+      "durationMs": 89790,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/36142276.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 76%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "6ur6vZtjNXV2iQ1V0Sun8c",
+          "spotifyUri": "spotify:track:6ur6vZtjNXV2iQ1V0Sun8c",
+          "title": "Зига ой!",
+          "artists": [
+            "Kunteynir",
+            "158"
+          ],
+          "album": "Блёвбургер",
+          "durationMs": 89786,
+          "explicit": true,
+          "score": 0.76,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "36161917",
+      "title": "К солнцу",
+      "artists": [
+        "Kunteynir",
+        "sptsh",
+        "Труман"
+      ],
+      "album": "5 лет",
+      "version": null,
+      "durationMs": 128770,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/36161917.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 76%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "0vHm0hfme2hHErkc8cFm3K",
+          "spotifyUri": "spotify:track:0vHm0hfme2hHErkc8cFm3K",
+          "title": "От сердца к солнцу",
+          "artists": [
+            "Kunteynir",
+            "sptsh",
+            "Труман"
+          ],
+          "album": "5 лет",
+          "durationMs": 128773,
+          "explicit": true,
+          "score": 0.76,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "38563412",
+      "title": "Холодные Ребра",
+      "artists": [
+        "GONE.Fludd"
+      ],
+      "album": "Формы и Пустота",
+      "version": "feat. techno",
+      "durationMs": 205770,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/38563412.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 94%: точное название; частичные исполнители; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "2BUEndNC419utYw1SheSUe",
+          "spotifyUri": "spotify:track:2BUEndNC419utYw1SheSUe",
+          "title": "Холодные Ребра",
+          "artists": [
+            "GONE.Fludd",
+            "techno"
+          ],
+          "album": "Формы и Пустота",
+          "durationMs": 205774,
+          "explicit": true,
+          "score": 0.935,
+          "versionConflict": false,
+          "reason": "точное название; частичные исполнители; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "6mYAB4DE5KS5EsLn6vaMds",
+          "spotifyUri": "spotify:track:6mYAB4DE5KS5EsLn6vaMds",
+          "title": "Холодные Ребра",
+          "artists": [
+            "GONE.Fludd",
+            "techno"
+          ],
+          "album": "Формы и Пустота",
+          "durationMs": 205774,
+          "explicit": true,
+          "score": 0.935,
+          "versionConflict": false,
+          "reason": "точное название; частичные исполнители; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "40254858",
+      "title": "Сегодня воскресенье",
+      "artists": [
+        "ШАРЫ"
+      ],
+      "album": "Маленькая часть чужих проблем",
+      "version": "Bonus Track",
+      "durationMs": 263460,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/40254858.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 76%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "3dJq14z6X3CRujEO1WKjm0",
+          "spotifyUri": "spotify:track:3dJq14z6X3CRujEO1WKjm0",
+          "title": "Сегодня воскресенье (Bonus Track)",
+          "artists": [
+            "ШАРЫ"
+          ],
+          "album": "Маленькая часть чужих проблем",
+          "durationMs": 263468,
+          "explicit": false,
+          "score": 0.76,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "43707489",
+      "title": "Яд",
+      "artists": [
+        "Стереополина"
+      ],
+      "album": "Яд",
+      "version": null,
+      "durationMs": 227830,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/43707489.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 85%: точное название; исполнители совпадают; Δt=24с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "6ebfrSTq6f7mZG7rUbvoZh",
+          "spotifyUri": "spotify:track:6ebfrSTq6f7mZG7rUbvoZh",
+          "title": "Яд",
+          "artists": [
+            "Стереополина"
+          ],
+          "album": "Яд",
+          "durationMs": 203985,
+          "explicit": false,
+          "score": 0.85,
+          "versionConflict": false,
+          "reason": "точное название; исполнители совпадают; Δt=24с"
+        },
+        {
+          "spotifyTrackId": "59vIllaE2ottAAAtAiAuLt",
+          "spotifyUri": "spotify:track:59vIllaE2ottAAAtAiAuLt",
+          "title": "Яд",
+          "artists": [
+            "Эрика Лундмоен"
+          ],
+          "album": "Источник",
+          "durationMs": 216833,
+          "explicit": false,
+          "score": 0.53,
+          "versionConflict": false,
+          "reason": "точное название; другие исполнители; Δt=11с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "45551598",
+      "title": "К****н",
+      "artists": [
+        "Не будите спящих"
+      ],
+      "album": "Делай своё дело",
+      "version": "новая версия",
+      "durationMs": 243300,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/45551598.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 43%: слабое название; частичные исполнители; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "56wabSaa9vQoeYai0CbNlq",
+          "spotifyUri": "spotify:track:56wabSaa9vQoeYai0CbNlq",
+          "title": "Кокаин (новая версия)",
+          "artists": [
+            "Группа \"Не будите спящих\""
+          ],
+          "album": "Делай свое дело",
+          "durationMs": 243356,
+          "explicit": false,
+          "score": 0.428,
+          "versionConflict": false,
+          "reason": "слабое название; частичные исполнители; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "45564126",
+      "title": "Дым – мой круговорот",
+      "artists": [
+        "StaFFорд63"
+      ],
+      "album": "Дым – мой круговорот",
+      "version": "Jarico Remix",
+      "durationMs": 141840,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/45564126.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 74%: похожее название; частичные исполнители; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "4EYbuFmXHN2f4StqpMKoPb",
+          "spotifyUri": "spotify:track:4EYbuFmXHN2f4StqpMKoPb",
+          "title": "Дым - мой круговорот (Jarico Remix)",
+          "artists": [
+            "StaFFорд63",
+            "Jarico"
+          ],
+          "album": "Дым - мой круговорот (Remixes)",
+          "durationMs": 141840,
+          "explicit": true,
+          "score": 0.743,
+          "versionConflict": false,
+          "reason": "похожее название; частичные исполнители; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "3SPjbWaO979kyiJUR27uKS",
+          "spotifyUri": "spotify:track:3SPjbWaO979kyiJUR27uKS",
+          "title": "Дым - мой круговорот (Jarico Remix)",
+          "artists": [
+            "StaFFорд63",
+            "Jarico"
+          ],
+          "album": "Километры пляжа",
+          "durationMs": 141870,
+          "explicit": true,
+          "score": 0.743,
+          "versionConflict": false,
+          "reason": "похожее название; частичные исполнители; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "4mZriC801MplKlDiWCYDfk",
+          "spotifyUri": "spotify:track:4mZriC801MplKlDiWCYDfk",
+          "title": "Дым - мой круговорот (Tropic Remix)",
+          "artists": [
+            "StaFFорд63",
+            "Tropic"
+          ],
+          "album": "Дым - мой круговорот (Remixes)",
+          "durationMs": 163896,
+          "explicit": true,
+          "score": 0.593,
+          "versionConflict": false,
+          "reason": "похожее название; частичные исполнители; Δt=22с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "48591459",
+      "title": "Пуля на вылет",
+      "artists": [
+        "N1NT3ND0",
+        "QП"
+      ],
+      "album": "N1NT3ND0",
+      "version": null,
+      "durationMs": 215130,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/48591459.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 52%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "2rt2eCcCuZVpFNb2zXiaHo",
+          "spotifyUri": "spotify:track:2rt2eCcCuZVpFNb2zXiaHo",
+          "title": "Bullet Fly",
+          "artists": [
+            "N1NT3ND0",
+            "QП"
+          ],
+          "album": "N1NT3ND0",
+          "durationMs": 215132,
+          "explicit": true,
+          "score": 0.52,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "2uPXJFmzjIhhc0EdrfC8P5",
+          "spotifyUri": "spotify:track:2uPXJFmzjIhhc0EdrfC8P5",
+          "title": "Nothing to Do",
+          "artists": [
+            "N1NT3ND0",
+            "QП"
+          ],
+          "album": "N1NT3ND0",
+          "durationMs": 220566,
+          "explicit": true,
+          "score": 0.42,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=5с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "48591466",
+      "title": "ЧП",
+      "artists": [
+        "N1NT3ND0"
+      ],
+      "album": "N1NT3ND0",
+      "version": null,
+      "durationMs": 244340,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/48591466.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 52%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "195XLaBInYvnJMo4fzLNql",
+          "spotifyUri": "spotify:track:195XLaBInYvnJMo4fzLNql",
+          "title": "ChP",
+          "artists": [
+            "N1NT3ND0"
+          ],
+          "album": "N1NT3ND0",
+          "durationMs": 244343,
+          "explicit": true,
+          "score": 0.52,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "50400502",
+      "title": "Амфетовитаминовая война",
+      "artists": [
+        "МУККА"
+      ],
+      "album": "Девочка с каре",
+      "version": null,
+      "durationMs": 183510,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/50400502.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 68%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "2Adrxzci0muvgoPiy4Z7fU",
+          "spotifyUri": "spotify:track:2Adrxzci0muvgoPiy4Z7fU",
+          "title": "ВИТАМИНОВАЯ ВОЙНА",
+          "artists": [
+            "МУККА"
+          ],
+          "album": "ДЕВОЧКА С КАРЕ",
+          "durationMs": 183514,
+          "explicit": false,
+          "score": 0.68,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "50400506",
+      "title": "Девочка с каре",
+      "artists": [
+        "МУККА"
+      ],
+      "album": "Девочка с каре",
+      "version": "Piano",
+      "durationMs": 170840,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/50400506.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 90%: точное название; исполнители совпадают; Δt=14с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "3wm7R39Zb2ZLggjd7s7PCs",
+          "spotifyUri": "spotify:track:3wm7R39Zb2ZLggjd7s7PCs",
+          "title": "ДЕВОЧКА С КАРЕ",
+          "artists": [
+            "МУККА"
+          ],
+          "album": "ДЕВОЧКА С КАРЕ",
+          "durationMs": 156943,
+          "explicit": false,
+          "score": 0.9,
+          "versionConflict": false,
+          "reason": "точное название; исполнители совпадают; Δt=14с"
+        },
+        {
+          "spotifyTrackId": "3G0mji13LC1rwRjwzlp47w",
+          "spotifyUri": "spotify:track:3G0mji13LC1rwRjwzlp47w",
+          "title": "ДЕВОЧКА С КАРЕ - Piano",
+          "artists": [
+            "МУККА"
+          ],
+          "album": "ДЕВОЧКА С КАРЕ",
+          "durationMs": 170840,
+          "explicit": false,
+          "score": 0.88,
+          "versionConflict": false,
+          "reason": "похожее название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "22MtmUSg12zTyZEr73N7B7",
+          "spotifyUri": "spotify:track:22MtmUSg12zTyZEr73N7B7",
+          "title": "Девочка с каре",
+          "artists": [
+            "Максим Свобода",
+            "Кристина Кошелева"
+          ],
+          "album": "Девочка с каре",
+          "durationMs": 174391,
+          "explicit": false,
+          "score": 0.63,
+          "versionConflict": false,
+          "reason": "точное название; другие исполнители; Δt=4с"
+        },
+        {
+          "spotifyTrackId": "67GS8bo70jUmm8yMDigJvH",
+          "spotifyUri": "spotify:track:67GS8bo70jUmm8yMDigJvH",
+          "title": "Девочка с каре",
+          "artists": [
+            "Комнатные Хейтеры"
+          ],
+          "album": "Девочка с каре",
+          "durationMs": 158400,
+          "explicit": false,
+          "score": 0.53,
+          "versionConflict": false,
+          "reason": "точное название; другие исполнители; Δt=12с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "52765480",
+      "title": "Surname",
+      "artists": [
+        "Big Baby Tape"
+      ],
+      "album": "ARGUMENTS & FACTS",
+      "version": "Prod. DJ Tape & Aarne",
+      "durationMs": 157380,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/52765480.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 62%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "5vu4YQc9QzfkKRvDGcKkOb",
+          "spotifyUri": "spotify:track:5vu4YQc9QzfkKRvDGcKkOb",
+          "title": "Surname (Prod. DJ Tape & Aarne)",
+          "artists": [
+            "Big Baby Tape"
+          ],
+          "album": "ARGUMENTS & FACTS",
+          "durationMs": 157385,
+          "explicit": true,
+          "score": 0.616,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "15epnOVXX9PRB7A6z3YtZV",
+          "spotifyUri": "spotify:track:15epnOVXX9PRB7A6z3YtZV",
+          "title": "Trap Luv",
+          "artists": [
+            "Big Baby Tape"
+          ],
+          "album": "Trap Luv",
+          "durationMs": 147469,
+          "explicit": true,
+          "score": 0.42,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=10с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "52765483",
+      "title": "Brigada",
+      "artists": [
+        "Big Baby Tape"
+      ],
+      "album": "ARGUMENTS & FACTS",
+      "version": "Prod. DJ Tape",
+      "durationMs": 144340,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/52765483.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 64%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "2mfGgcMLdDrzVudn3Vu7vg",
+          "spotifyUri": "spotify:track:2mfGgcMLdDrzVudn3Vu7vg",
+          "title": "Brigada (Prod. DJ Tape)",
+          "artists": [
+            "Big Baby Tape"
+          ],
+          "album": "ARGUMENTS & FACTS",
+          "durationMs": 144344,
+          "explicit": true,
+          "score": 0.64,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "5NlUfFPL2z3RWAXy8NcRs8",
+          "spotifyUri": "spotify:track:5NlUfFPL2z3RWAXy8NcRs8",
+          "title": "Gimme The Loot",
+          "artists": [
+            "Big Baby Tape"
+          ],
+          "album": "Dragonborn",
+          "durationMs": 140540,
+          "explicit": true,
+          "score": 0.52,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=4с"
+        },
+        {
+          "spotifyTrackId": "15epnOVXX9PRB7A6z3YtZV",
+          "spotifyUri": "spotify:track:15epnOVXX9PRB7A6z3YtZV",
+          "title": "Trap Luv",
+          "artists": [
+            "Big Baby Tape"
+          ],
+          "album": "Trap Luv",
+          "durationMs": 147469,
+          "explicit": true,
+          "score": 0.52,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=3с"
+        },
+        {
+          "spotifyTrackId": "5vu4YQc9QzfkKRvDGcKkOb",
+          "spotifyUri": "spotify:track:5vu4YQc9QzfkKRvDGcKkOb",
+          "title": "Surname (Prod. DJ Tape & Aarne)",
+          "artists": [
+            "Big Baby Tape"
+          ],
+          "album": "ARGUMENTS & FACTS",
+          "durationMs": 157385,
+          "explicit": true,
+          "score": 0.42,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=13с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "53223217",
+      "title": "Никотин",
+      "artists": [
+        "Ганвест",
+        "Alexei Shkurko"
+      ],
+      "album": "Никотин",
+      "version": "Alexei Shkurko Remix",
+      "durationMs": 183710,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/53223217.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 64%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "7DU82ufT1fe1uT4JNp7KhQ",
+          "spotifyUri": "spotify:track:7DU82ufT1fe1uT4JNp7KhQ",
+          "title": "Никотин - Alexei Shkurko Remix",
+          "artists": [
+            "Ганвест",
+            "Alexei Shkurko"
+          ],
+          "album": "Никотин (Alexei Shkurko Remix)",
+          "durationMs": 183717,
+          "explicit": true,
+          "score": 0.64,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "53586382",
+      "title": "Блант дую",
+      "artists": [
+        "YUNG TRAPPA"
+      ],
+      "album": null,
+      "version": null,
+      "durationMs": null,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/53586382.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 47%: слабое название; исполнители совпадают)",
+      "candidates": [
+        {
+          "spotifyTrackId": "1yBZ3jeCzWftVAaU1aB4gw",
+          "spotifyUri": "spotify:track:1yBZ3jeCzWftVAaU1aB4gw",
+          "title": "Дую, нюхаю и пью",
+          "artists": [
+            "YUNG TRAPPA"
+          ],
+          "album": "Yung treezy crazy",
+          "durationMs": 182296,
+          "explicit": true,
+          "score": 0.466,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "53685461",
+      "title": "Theraflu (Freestyle)",
+      "artists": [
+        "YUNG TRAPPA"
+      ],
+      "album": "Jessie Pinkman",
+      "version": null,
+      "durationMs": 99000,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/53685461.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 76%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "2YCbpzqhfMuxn4XWMmOnRy",
+          "spotifyUri": "spotify:track:2YCbpzqhfMuxn4XWMmOnRy",
+          "title": "Theraflu",
+          "artists": [
+            "YUNG TRAPPA"
+          ],
+          "album": "Jessie Pinkman",
+          "durationMs": 98977,
+          "explicit": true,
+          "score": 0.76,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "63934931",
+      "title": "BFF",
+      "artists": [
+        "Lovesomemama",
+        "LIL KRYSTALLL"
+      ],
+      "album": "Real D",
+      "version": null,
+      "durationMs": 290880,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/63934931.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 60%: точное название; исполнители совпадают; Δt=61с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "42oH6wIEaUwtaJye8lRtwO",
+          "spotifyUri": "spotify:track:42oH6wIEaUwtaJye8lRtwO",
+          "title": "BFF",
+          "artists": [
+            "Lovesomemama",
+            "LIL KRYSTALLL"
+          ],
+          "album": "Real D",
+          "durationMs": 230000,
+          "explicit": true,
+          "score": 0.6,
+          "versionConflict": false,
+          "reason": "точное название; исполнители совпадают; Δt=61с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "66501221",
+      "title": "cyberpunk",
+      "artists": [
+        "plagueinside",
+        "KseroN"
+      ],
+      "album": "НЕОНУАР",
+      "version": "prod. by musiculll",
+      "durationMs": 196800,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/66501221.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 64%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "0eZzAFLw1pGHaSbKLrkuaR",
+          "spotifyUri": "spotify:track:0eZzAFLw1pGHaSbKLrkuaR",
+          "title": "cyberpunk - prod. by musiculll",
+          "artists": [
+            "plagueinside",
+            "KseroN"
+          ],
+          "album": "НЕОНУАР",
+          "durationMs": 196802,
+          "explicit": false,
+          "score": 0.64,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "66668868",
+      "title": "КАК ДЕЛИШКИ  [Guitar by ANTON BENDER]",
+      "artists": [
+        "GONE.Fludd"
+      ],
+      "album": "VOODOO CHILD",
+      "version": "Acoustic",
+      "durationMs": 199840,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/66668868.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 80%: похожее название; частичные исполнители; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "6iiz3hwpr2cjVOy5IeJAGr",
+          "spotifyUri": "spotify:track:6iiz3hwpr2cjVOy5IeJAGr",
+          "title": "КАК ДЕЛИШКИ - Anton Bender Acoustic Guitar",
+          "artists": [
+            "GONE.Fludd",
+            "ANTON BENDER"
+          ],
+          "album": "VOODOO CHILD",
+          "durationMs": 199846,
+          "explicit": false,
+          "score": 0.798,
+          "versionConflict": false,
+          "reason": "похожее название; частичные исполнители; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "68074224",
+      "title": "Не прут колёса",
+      "artists": [
+        "Kunteynir"
+      ],
+      "album": "Дорога в облака",
+      "version": "prod. by Lucky",
+      "durationMs": 176500,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/68074224.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 76%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "6xhos61o07I2h0xl9JKKR1",
+          "spotifyUri": "spotify:track:6xhos61o07I2h0xl9JKKR1",
+          "title": "Не прут колёса (prod. by Lucky)",
+          "artists": [
+            "Kunteynir"
+          ],
+          "album": "Дорога в облака",
+          "durationMs": 176504,
+          "explicit": true,
+          "score": 0.76,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "0gqULBytO6ykMHkgLZzakP",
+          "spotifyUri": "spotify:track:0gqULBytO6ykMHkgLZzakP",
+          "title": "Фарш",
+          "artists": [
+            "Kunteynir"
+          ],
+          "album": "Фарш",
+          "durationMs": 163255,
+          "explicit": true,
+          "score": 0.42,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=13с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "68074242",
+      "title": "Горько",
+      "artists": [
+        "Kunteynir",
+        "GONE.Fludd"
+      ],
+      "album": "Дорога в облака",
+      "version": "prod. by Lucky",
+      "durationMs": 114800,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/68074242.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 64%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "3xEUUYuS0ZKcx9guKj4LJj",
+          "spotifyUri": "spotify:track:3xEUUYuS0ZKcx9guKj4LJj",
+          "title": "Горько [prod. by Lucky]",
+          "artists": [
+            "Kunteynir",
+            "GONE.Fludd"
+          ],
+          "album": "Дорога в облака",
+          "durationMs": 114809,
+          "explicit": true,
+          "score": 0.64,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "0QJraqTN8RS3tERwxXHoIo",
+          "spotifyUri": "spotify:track:0QJraqTN8RS3tERwxXHoIo",
+          "title": "Горько",
+          "artists": [
+            "Kunteynir"
+          ],
+          "album": "Горько",
+          "durationMs": 167680,
+          "explicit": true,
+          "score": 0.48,
+          "versionConflict": false,
+          "reason": "точное название; частичные исполнители; Δt=53с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "70691077",
+      "title": "Голодный пёс",
+      "artists": [
+        "SEEMEE",
+        "SODA LUV"
+      ],
+      "album": "TXC",
+      "version": "prod. by Pretty Scream",
+      "durationMs": 171700,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/70691077.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 68%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "08zBmZAmhY7KlFNpHXZhjV",
+          "spotifyUri": "spotify:track:08zBmZAmhY7KlFNpHXZhjV",
+          "title": "Голодный пёс [prod. by Pretty Scream]",
+          "artists": [
+            "SEEMEE",
+            "SODA LUV"
+          ],
+          "album": "TXC",
+          "durationMs": 171707,
+          "explicit": true,
+          "score": 0.68,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "4jUmIqHt7nsqfKj2iNikEQ",
+          "spotifyUri": "spotify:track:4jUmIqHt7nsqfKj2iNikEQ",
+          "title": "Голодный пёс [prod. by Pretty Scream]",
+          "artists": [
+            "SEEMEE",
+            "SODA LUV"
+          ],
+          "album": "Голодный пёс [prod. by Pretty Scream]",
+          "durationMs": 171707,
+          "explicit": true,
+          "score": 0.68,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "72063039",
+      "title": "ХОТБОКС",
+      "artists": [
+        "SODA LUV"
+      ],
+      "album": "ХОТБОКС",
+      "version": "prod. by Young Royce",
+      "durationMs": 96330,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/72063039.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 62%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "3LiyBbbo5Negbgq9RV9qJa",
+          "spotifyUri": "spotify:track:3LiyBbbo5Negbgq9RV9qJa",
+          "title": "ХОТБОКС (prod. by Young Royce)",
+          "artists": [
+            "SODA LUV"
+          ],
+          "album": "ХОТБОКС (prod. by Young Royce)",
+          "durationMs": 96336,
+          "explicit": true,
+          "score": 0.616,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "77143804",
+      "title": "Дегенерат",
+      "artists": [
+        "Джарахов",
+        "MORGENSHTERN"
+      ],
+      "album": "Дегенерат",
+      "version": "DELUXE",
+      "durationMs": 90430,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/77143804.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 76%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "7f6RO1cnGOZfuIhGviPlgF",
+          "spotifyUri": "spotify:track:7f6RO1cnGOZfuIhGviPlgF",
+          "title": "Дегенерат (DELUXE)",
+          "artists": [
+            "Джарахов",
+            "MORGENSHTERN"
+          ],
+          "album": "Дегенерат (DELUXE)",
+          "durationMs": 90435,
+          "explicit": true,
+          "score": 0.76,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "73na6WCL9RxqRL08Jj3AoN",
+          "spotifyUri": "spotify:track:73na6WCL9RxqRL08Jj3AoN",
+          "title": "Дегенерат",
+          "artists": [
+            "Джарахов"
+          ],
+          "album": "Дегенерат",
+          "durationMs": 107925,
+          "explicit": true,
+          "score": 0.73,
+          "versionConflict": false,
+          "reason": "точное название; частичные исполнители; Δt=17с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "77381045",
+      "title": "ПОЛНЫЙ ГАЗ",
+      "artists": [
+        "Big Russian Boss"
+      ],
+      "album": "ПОЛНЫЙ ГАЗ",
+      "version": "Drift phonk jdm basboosted remix",
+      "durationMs": 175650,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/77381045.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 66%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "3R0B3nmMUO6zcg4q9CTdEe",
+          "spotifyUri": "spotify:track:3R0B3nmMUO6zcg4q9CTdEe",
+          "title": "ПОЛНЫЙ ГАЗ - Drift phonk jdm basboosted remix",
+          "artists": [
+            "Big Russian Boss"
+          ],
+          "album": "ПОЛНЫЙ ГАЗ (Drift phonk jdm basboosted remix)",
+          "durationMs": 175658,
+          "explicit": true,
+          "score": 0.657,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "78489534",
+      "title": "Солнце",
+      "artists": [
+        "Слава КПСС"
+      ],
+      "album": "Lil Бутер",
+      "version": null,
+      "durationMs": 247380,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/78489534.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 64%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "5rvHe6LSm5S7hc6PRe8Dhs",
+          "spotifyUri": "spotify:track:5rvHe6LSm5S7hc6PRe8Dhs",
+          "title": "Солнце (Из сериала «Струны»)",
+          "artists": [
+            "Слава КПСС"
+          ],
+          "album": "Солнце (Из сериала «Струны»)",
+          "durationMs": 247384,
+          "explicit": true,
+          "score": 0.64,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "85971524",
+      "title": "WINDOWS",
+      "artists": [
+        "SEEMEE",
+        "MAYOT"
+      ],
+      "album": "TXC",
+      "version": "prod. by DooMee, TonySouljah & VisaGangBeatz",
+      "durationMs": 100310,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/85971524.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 60%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "4oS6FdPHC5XkwIts9DiGt1",
+          "spotifyUri": "spotify:track:4oS6FdPHC5XkwIts9DiGt1",
+          "title": "WINDOWS [prod. by DooMee, TonySouljah & VisaGangBeatz]",
+          "artists": [
+            "SEEMEE",
+            "MAYOT"
+          ],
+          "album": "TXC",
+          "durationMs": 100310,
+          "explicit": true,
+          "score": 0.6,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "85971535",
+      "title": "Битбокс",
+      "artists": [
+        "SEEMEE",
+        "OG Buda"
+      ],
+      "album": "TXC",
+      "version": "prod. by chronic",
+      "durationMs": 126540,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/85971535.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 64%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "2SKuXXJwxCOMUQAbFdO4QE",
+          "spotifyUri": "spotify:track:2SKuXXJwxCOMUQAbFdO4QE",
+          "title": "Битбокс [prod. by chronic]",
+          "artists": [
+            "SEEMEE",
+            "OG Buda"
+          ],
+          "album": "TXC",
+          "durationMs": 126548,
+          "explicit": true,
+          "score": 0.64,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "4b6XGsP5jYKWZWdQREWflM",
+          "spotifyUri": "spotify:track:4b6XGsP5jYKWZWdQREWflM",
+          "title": "ДЭНЧИК",
+          "artists": [
+            "SEEMEE"
+          ],
+          "album": "ДЭНЧИК",
+          "durationMs": 126514,
+          "explicit": true,
+          "score": 0.4,
+          "versionConflict": false,
+          "reason": "слабое название; частичные исполнители; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "90199334",
+      "title": "No Pasarán  Pt. 2",
+      "artists": [
+        "Santiz"
+      ],
+      "album": "52 Герца",
+      "version": null,
+      "durationMs": 193370,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/90199334.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 81%: похожее название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "0Tg9xspQgawohRwwH20L0z",
+          "spotifyUri": "spotify:track:0Tg9xspQgawohRwwH20L0z",
+          "title": "No Pasaran Pt. 2",
+          "artists": [
+            "Santiz"
+          ],
+          "album": "52 Герца",
+          "durationMs": 193359,
+          "explicit": true,
+          "score": 0.808,
+          "versionConflict": false,
+          "reason": "похожее название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "4T4Q1hK4TwkKR0vSlhBkNX",
+          "spotifyUri": "spotify:track:4T4Q1hK4TwkKR0vSlhBkNX",
+          "title": "No Pasaran",
+          "artists": [
+            "Santiz"
+          ],
+          "album": "52 Герца",
+          "durationMs": 176249,
+          "explicit": true,
+          "score": 0.466,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=17с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "90841991",
+      "title": "Jump!",
+      "artists": [
+        "Lida"
+      ],
+      "album": "МОЕ ИМЯ ЛИДА",
+      "version": "стадионная",
+      "durationMs": 227200,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/90841991.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 76%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "4PpK1n3sLTmm7jjTXZ52Rs",
+          "spotifyUri": "spotify:track:4PpK1n3sLTmm7jjTXZ52Rs",
+          "title": "Jump! (cтадионная)",
+          "artists": [
+            "Lida"
+          ],
+          "album": "МОЕ ИМЯ ЛИДА",
+          "durationMs": 227200,
+          "explicit": false,
+          "score": 0.76,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "93401053",
+      "title": "Я е**л в рот",
+      "artists": [
+        "Паша Техник"
+      ],
+      "album": "264.1",
+      "version": "prod. by fd vadim",
+      "durationMs": 180060,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/93401053.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 79%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "0ZQz2uDczPyCLXvIQfoLKM",
+          "spotifyUri": "spotify:track:0ZQz2uDczPyCLXvIQfoLKM",
+          "title": "Я е**л в рот (prod. by fd vadim)",
+          "artists": [
+            "Паша Техник"
+          ],
+          "album": "Я е**л в рот (prod. by fd vadim)",
+          "durationMs": 180000,
+          "explicit": true,
+          "score": 0.787,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "5mYcbVMjePfrBpZsTYmCjK",
+          "spotifyUri": "spotify:track:5mYcbVMjePfrBpZsTYmCjK",
+          "title": "Я ебал в рот (prod. by fd vadim)",
+          "artists": [
+            "Паша Техник"
+          ],
+          "album": "264.1",
+          "durationMs": 180066,
+          "explicit": true,
+          "score": 0.664,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "103844893",
+      "title": "GLO",
+      "artists": [
+        "Scally Milano"
+      ],
+      "album": "Пропаганда денег",
+      "version": "Bonus Track",
+      "durationMs": 136620,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/103844893.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 68%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "1BhSzWhiY5lSeUTWFf7oDC",
+          "spotifyUri": "spotify:track:1BhSzWhiY5lSeUTWFf7oDC",
+          "title": "GLO - Bonus Track",
+          "artists": [
+            "Scally Milano"
+          ],
+          "album": "Пропаганда денег",
+          "durationMs": 136615,
+          "explicit": true,
+          "score": 0.68,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "17OsdCy4DldYMATbgrTcDW",
+          "spotifyUri": "spotify:track:17OsdCy4DldYMATbgrTcDW",
+          "title": "Буш",
+          "artists": [
+            "Scally Milano",
+            "Big Baby Tape"
+          ],
+          "album": "Эмоции",
+          "durationMs": 141000,
+          "explicit": true,
+          "score": 0.455,
+          "versionConflict": false,
+          "reason": "слабое название; частичные исполнители; Δt=4с"
+        },
+        {
+          "spotifyTrackId": "4EvHKDBAaL2b6MX0BH37Kq",
+          "spotifyUri": "spotify:track:4EvHKDBAaL2b6MX0BH37Kq",
+          "title": "Рифмы Из Пятиэтажек",
+          "artists": [
+            "Scally Milano",
+            "6100"
+          ],
+          "album": "Эмоции",
+          "durationMs": 133475,
+          "explicit": true,
+          "score": 0.455,
+          "versionConflict": false,
+          "reason": "слабое название; частичные исполнители; Δt=3с"
+        },
+        {
+          "spotifyTrackId": "0NXfSNEHGChfTGdMh0wViB",
+          "spotifyUri": "spotify:track:0NXfSNEHGChfTGdMh0wViB",
+          "title": "Сталкер",
+          "artists": [
+            "Scally Milano"
+          ],
+          "album": "Сталкер",
+          "durationMs": 124379,
+          "explicit": false,
+          "score": 0.42,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=12с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "104242342",
+      "title": "ТГК",
+      "artists": [
+        "OG Buda"
+      ],
+      "album": "FREERIO 2",
+      "version": null,
+      "durationMs": 97950,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/104242342.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 52%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "2MyUSnUMOzpsxVxaCdPHos",
+          "spotifyUri": "spotify:track:2MyUSnUMOzpsxVxaCdPHos",
+          "title": "ТТК",
+          "artists": [
+            "OG Buda"
+          ],
+          "album": "FREERIO 2",
+          "durationMs": 97959,
+          "explicit": true,
+          "score": 0.52,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "106574623",
+      "title": "Beggin",
+      "artists": [
+        "Maladoy Prince"
+      ],
+      "album": "Beggin",
+      "version": null,
+      "durationMs": 102000,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/106574623.mp3",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 42%: слабое название; исполнители совпадают; Δt=5с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "7fNqqPbF1pNQU4q8GyMQug",
+          "spotifyUri": "spotify:track:7fNqqPbF1pNQU4q8GyMQug",
+          "title": "Мамасита",
+          "artists": [
+            "Maladoy Prince"
+          ],
+          "album": "Мамасита",
+          "durationMs": 96791,
+          "explicit": true,
+          "score": 0.42,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=5с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "109990530",
+      "title": "Двигай Жопой",
+      "artists": [
+        "Scally Milano"
+      ],
+      "album": "Really Rich",
+      "version": null,
+      "durationMs": 131330,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/109990530",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 85%: точное название; исполнители совпадают; Δt=21с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "5gxCeS66Q0K7tuJkjj7LV5",
+          "spotifyUri": "spotify:track:5gxCeS66Q0K7tuJkjj7LV5",
+          "title": "Двигай Жопой",
+          "artists": [
+            "Scally Milano"
+          ],
+          "album": "Really Rich",
+          "durationMs": 110333,
+          "explicit": true,
+          "score": 0.85,
+          "versionConflict": false,
+          "reason": "точное название; исполнители совпадают; Δt=21с"
+        },
+        {
+          "spotifyTrackId": "0maJW4YwaDI14OtHfzig0e",
+          "spotifyUri": "spotify:track:0maJW4YwaDI14OtHfzig0e",
+          "title": "Подкован",
+          "artists": [
+            "Scally Milano"
+          ],
+          "album": "Пропаганда денег",
+          "durationMs": 133333,
+          "explicit": true,
+          "score": 0.52,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=2с"
+        },
+        {
+          "spotifyTrackId": "1746Ra6zOmaNduYD3EJ1Ac",
+          "spotifyUri": "spotify:track:1746Ra6zOmaNduYD3EJ1Ac",
+          "title": "Подкован",
+          "artists": [
+            "Scally Milano"
+          ],
+          "album": "Подкован",
+          "durationMs": 133333,
+          "explicit": true,
+          "score": 0.52,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=2с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "110023314",
+      "title": "Твоего тепла",
+      "artists": [
+        "MAYOT",
+        "FENDIGLOCK"
+      ],
+      "album": "ЗАПРАВКА КИД 3",
+      "version": "BONUSTRACK",
+      "durationMs": 170290,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/110023314",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 84%: похожее название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "1TuEMTnhfbbe9qT1OLgro2",
+          "spotifyUri": "spotify:track:1TuEMTnhfbbe9qT1OLgro2",
+          "title": "Твоего тепла (BONUSTRACK)",
+          "artists": [
+            "MAYOT",
+            "FENDIGLOCK"
+          ],
+          "album": "ЗАПРАВКА КИД 3",
+          "durationMs": 170294,
+          "explicit": true,
+          "score": 0.84,
+          "versionConflict": false,
+          "reason": "похожее название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "110132825",
+      "title": "юзаю твоё фото",
+      "artists": [
+        "morphy"
+      ],
+      "album": "эмфи лав",
+      "version": null,
+      "durationMs": 92590,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/110132825",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 84%: похожее название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "7EGR6nz4WzJVcSJ1nyLpGL",
+          "spotifyUri": "spotify:track:7EGR6nz4WzJVcSJ1nyLpGL",
+          "title": "твоё фото",
+          "artists": [
+            "morphy"
+          ],
+          "album": "эмфи лав",
+          "durationMs": 92598,
+          "explicit": false,
+          "score": 0.84,
+          "versionConflict": false,
+          "reason": "похожее название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "1ZnUwWI9UPWwDh4POseAFC",
+          "spotifyUri": "spotify:track:1ZnUwWI9UPWwDh4POseAFC",
+          "title": "привычки",
+          "artists": [
+            "morphy"
+          ],
+          "album": "привычки",
+          "durationMs": 96168,
+          "explicit": false,
+          "score": 0.52,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=4с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "110263534",
+      "title": "Романтично",
+      "artists": [
+        "uglystephan"
+      ],
+      "album": "15",
+      "version": "Bonus",
+      "durationMs": 86950,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/110263534",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 76%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "4olO7c8kNBACOtk4NNN8rg",
+          "spotifyUri": "spotify:track:4olO7c8kNBACOtk4NNN8rg",
+          "title": "Романтично (Bonus)",
+          "artists": [
+            "uglystephan"
+          ],
+          "album": "15",
+          "durationMs": 86956,
+          "explicit": true,
+          "score": 0.76,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "7cENTAXDlNYPTxAe4JoU6d",
+          "spotifyUri": "spotify:track:7cENTAXDlNYPTxAe4JoU6d",
+          "title": "Романтично (Bonus)",
+          "artists": [
+            "uglystephan"
+          ],
+          "album": "15",
+          "durationMs": 86956,
+          "explicit": true,
+          "score": 0.76,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "1e8vwn8hQuE8F1NPYMAbYu",
+          "spotifyUri": "spotify:track:1e8vwn8hQuE8F1NPYMAbYu",
+          "title": "забудь",
+          "artists": [
+            "uglystephan"
+          ],
+          "album": "забудь",
+          "durationMs": 98650,
+          "explicit": true,
+          "score": 0.42,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=12с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "111618481",
+      "title": "Не легко",
+      "artists": [
+        "Whole Lotta Swag"
+      ],
+      "album": "FiRMA Flo",
+      "version": "Station Audio",
+      "durationMs": 134400,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/111618481",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 42%: слабое название; исполнители совпадают; Δt=5с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "7eraH0QBa5UrNKyN9a8d75",
+          "spotifyUri": "spotify:track:7eraH0QBa5UrNKyN9a8d75",
+          "title": "Разница",
+          "artists": [
+            "Whole Lotta Swag"
+          ],
+          "album": "NEW COAST",
+          "durationMs": 139805,
+          "explicit": true,
+          "score": 0.42,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=5с"
+        },
+        {
+          "spotifyTrackId": "51tsvP9IpvG2qPvWAiISHz",
+          "spotifyUri": "spotify:track:51tsvP9IpvG2qPvWAiISHz",
+          "title": "ЗМ",
+          "artists": [
+            "Whole Lotta Swag"
+          ],
+          "album": "First Day In Therapy",
+          "durationMs": 128000,
+          "explicit": true,
+          "score": 0.42,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=6с"
+        },
+        {
+          "spotifyTrackId": "7A6LLTrQY8Zr3HGpjRJLNJ",
+          "spotifyUri": "spotify:track:7A6LLTrQY8Zr3HGpjRJLNJ",
+          "title": "Травмы",
+          "artists": [
+            "Whole Lotta Swag"
+          ],
+          "album": "68 Languages",
+          "durationMs": 129230,
+          "explicit": true,
+          "score": 0.42,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=5с"
+        },
+        {
+          "spotifyTrackId": "59NQ6V9eSxa0tG2kuujigJ",
+          "spotifyUri": "spotify:track:59NQ6V9eSxa0tG2kuujigJ",
+          "title": "Поус",
+          "artists": [
+            "Whole Lotta Swag"
+          ],
+          "album": "NEW COAST",
+          "durationMs": 120003,
+          "explicit": true,
+          "score": 0.42,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=14с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "114603431",
+      "title": "12 лет назад",
+      "artists": [
+        "inownlove",
+        "SEEMEE"
+      ],
+      "album": "LOW FLOW",
+      "version": "Inownlove Remix",
+      "durationMs": 142720,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/114603431",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 81%: похожее название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "1XkXItTnQbUnehkC9BtDXm",
+          "spotifyUri": "spotify:track:1XkXItTnQbUnehkC9BtDXm",
+          "title": "12 лет назад (Inownlove Remix)",
+          "artists": [
+            "Inownlove",
+            "SEEMEE"
+          ],
+          "album": "LOW FLOW",
+          "durationMs": 142727,
+          "explicit": true,
+          "score": 0.808,
+          "versionConflict": false,
+          "reason": "похожее название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "117786975",
+      "title": "2033 (prod. by cliqueforce, adow, 3kmydiorbag)",
+      "artists": [
+        "Heronwater"
+      ],
+      "album": "DREAMS MONEY CAN BUY",
+      "version": null,
+      "durationMs": 116410,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/117786975",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 60%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "7t0oORW6sUHlpmij4tv1I8",
+          "spotifyUri": "spotify:track:7t0oORW6sUHlpmij4tv1I8",
+          "title": "2033",
+          "artists": [
+            "Heronwater"
+          ],
+          "album": "DREAMS MONEY CAN BUY",
+          "durationMs": 116417,
+          "explicit": true,
+          "score": 0.6,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "3rflaJZRc58GfbD5V1WTU0",
+          "spotifyUri": "spotify:track:3rflaJZRc58GfbD5V1WTU0",
+          "title": "2033",
+          "artists": [
+            "Heronwater"
+          ],
+          "album": "2033",
+          "durationMs": 116417,
+          "explicit": true,
+          "score": 0.6,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "119923186",
+      "title": "Гикаю",
+      "artists": [
+        "OG Buda"
+      ],
+      "album": "POX VAWË",
+      "version": null,
+      "durationMs": 130900,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/119923186",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 76%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "59uaLMO8IXfcWxfbTwKpcs",
+          "spotifyUri": "spotify:track:59uaLMO8IXfcWxfbTwKpcs",
+          "title": "Гикаю, Мажет",
+          "artists": [
+            "OG Buda"
+          ],
+          "album": "POX VAWË",
+          "durationMs": 130909,
+          "explicit": true,
+          "score": 0.76,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "2S9cmZNWwwcBp57gAwWSna",
+          "spotifyUri": "spotify:track:2S9cmZNWwwcBp57gAwWSna",
+          "title": "SG2",
+          "artists": [
+            "OG Buda",
+            "4n Way"
+          ],
+          "album": "POX VAWË",
+          "durationMs": 133805,
+          "explicit": true,
+          "score": 0.455,
+          "versionConflict": false,
+          "reason": "слабое название; частичные исполнители; Δt=3с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "120805927",
+      "title": "заправка (prod. by рэйчи)",
+      "artists": [
+        "madk1d"
+      ],
+      "album": "Он сказал поехали!",
+      "version": null,
+      "durationMs": 96210,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/120805927",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 64%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "1V1kPp83Y3udzGoGtiW38Z",
+          "spotifyUri": "spotify:track:1V1kPp83Y3udzGoGtiW38Z",
+          "title": "заправка",
+          "artists": [
+            "madk1d"
+          ],
+          "album": "Он сказал поехали!",
+          "durationMs": 96214,
+          "explicit": true,
+          "score": 0.64,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "3VJxkmDcbbpgys9ZILJwEF",
+          "spotifyUri": "spotify:track:3VJxkmDcbbpgys9ZILJwEF",
+          "title": "рехаб",
+          "artists": [
+            "madk1d"
+          ],
+          "album": "ИЗВИНИТЕ ЗА ВНИМАНИЕ",
+          "durationMs": 91250,
+          "explicit": true,
+          "score": 0.52,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=5с"
+        },
+        {
+          "spotifyTrackId": "4wA5oS0IqwikB0KSjvR3xC",
+          "spotifyUri": "spotify:track:4wA5oS0IqwikB0KSjvR3xC",
+          "title": "засосы",
+          "artists": [
+            "madk1d"
+          ],
+          "album": "sexyswag",
+          "durationMs": 98823,
+          "explicit": true,
+          "score": 0.52,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=3с"
+        },
+        {
+          "spotifyTrackId": "1dpHnn6eh4Pz55UproSdJv",
+          "spotifyUri": "spotify:track:1dpHnn6eh4Pz55UproSdJv",
+          "title": "так похуй",
+          "artists": [
+            "madk1d"
+          ],
+          "album": "sexyswag",
+          "durationMs": 108000,
+          "explicit": true,
+          "score": 0.42,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=12с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "125243454",
+      "title": "Жестко",
+      "artists": [
+        "STED.D"
+      ],
+      "album": "Поле Чудес",
+      "version": "Breakbeat Remix",
+      "durationMs": 142220,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/125243454",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 68%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "62VoGZfFhrROb5AL3XYfEZ",
+          "spotifyUri": "spotify:track:62VoGZfFhrROb5AL3XYfEZ",
+          "title": "Жестко (Breakbeat Remix)",
+          "artists": [
+            "STED.D"
+          ],
+          "album": "Поле Чуд��с",
+          "durationMs": 142222,
+          "explicit": true,
+          "score": 0.68,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "6JNWD0uj77w8NdcEU80FXB",
+          "spotifyUri": "spotify:track:6JNWD0uj77w8NdcEU80FXB",
+          "title": "Жестко",
+          "artists": [
+            "STED.D"
+          ],
+          "album": "Жестко",
+          "durationMs": 133565,
+          "explicit": true,
+          "score": 0.45,
+          "versionConflict": true,
+          "reason": "точное название; исполнители совпадают; Δt=9с; конфликт версий:remix"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "128027859",
+      "title": "Рашн стайл",
+      "artists": [
+        "Предтрен"
+      ],
+      "album": "Рашн стайл",
+      "version": null,
+      "durationMs": 123480,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/128027859",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 47%: похожее название; другие исполнители; Δt=3с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "5mQ8tLbl2uoyrbU8HC1jAG",
+          "spotifyUri": "spotify:track:5mQ8tLbl2uoyrbU8HC1jAG",
+          "title": "Рашн Эмбиент Стайл",
+          "artists": [
+            "55sallam"
+          ],
+          "album": "Motosport",
+          "durationMs": 120000,
+          "explicit": true,
+          "score": 0.47,
+          "versionConflict": false,
+          "reason": "похожее название; другие исполнители; Δt=3с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "132344542",
+      "title": "OXIDE",
+      "artists": [
+        "dabbackwood"
+      ],
+      "album": "OXIDE",
+      "version": null,
+      "durationMs": 135600,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/132344542",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 85%: точное название; исполнители совпадают; Δt=17с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "0nj6fZS7QDbkl4fxV1TVGX",
+          "spotifyUri": "spotify:track:0nj6fZS7QDbkl4fxV1TVGX",
+          "title": "OXIDE",
+          "artists": [
+            "dabbackwood"
+          ],
+          "album": "OXIDE",
+          "durationMs": 152267,
+          "explicit": true,
+          "score": 0.85,
+          "versionConflict": false,
+          "reason": "точное название; исполнители совпадают; Δt=17с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "134265216",
+      "title": "ГНОМЫ",
+      "artists": [
+        "ЯМАУГЛИ",
+        "Murcielago Santana",
+        "Zheka.otkz",
+        "Young Bumer"
+      ],
+      "album": "ГНОМЫ",
+      "version": "prod. by TECHNOLOGY",
+      "durationMs": 263220,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/134265216",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 54%: точное название; частичные исполнители; Δt=50с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "5L0lYrFU90FNLgLePzJp0H",
+          "spotifyUri": "spotify:track:5L0lYrFU90FNLgLePzJp0H",
+          "title": "ГНОМЫ",
+          "artists": [
+            "ЯМАУГЛИ",
+            "Murcielago Santana",
+            "Zheka.otkz",
+            "Yung Bumer"
+          ],
+          "album": "ГНОМЫ",
+          "durationMs": 213664,
+          "explicit": true,
+          "score": 0.538,
+          "versionConflict": false,
+          "reason": "точное название; частичные исполнители; Δt=50с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "134575495",
+      "title": "Вверх, Вниз, Влево, Вправо (prod. Young & Rich)",
+      "artists": [
+        "Baby Melo"
+      ],
+      "album": "Вверх, Вниз, Влево, Вправо",
+      "version": null,
+      "durationMs": 120220,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/134575495",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 79%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "25UjdS914HA17t6ee2JEaV",
+          "spotifyUri": "spotify:track:25UjdS914HA17t6ee2JEaV",
+          "title": "Вверх, Вниз, Влево, Вправо",
+          "artists": [
+            "Baby Melo"
+          ],
+          "album": "Young & Rich",
+          "durationMs": 120227,
+          "explicit": true,
+          "score": 0.794,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "1OzwQuadxE1PesmKf3PwEt",
+          "spotifyUri": "spotify:track:1OzwQuadxE1PesmKf3PwEt",
+          "title": "Вверх, Вниз, Влево, Вправо",
+          "artists": [
+            "Baby Melo"
+          ],
+          "album": "Вверх, Вниз, Влево, Вправо",
+          "durationMs": 120227,
+          "explicit": true,
+          "score": 0.794,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "5ilSQU7mpiA3LNjr6fNBBl",
+          "spotifyUri": "spotify:track:5ilSQU7mpiA3LNjr6fNBBl",
+          "title": "Вверх, Вниз, Влево, Вправо",
+          "artists": [
+            "Baby Melo"
+          ],
+          "album": "Вверх, Вниз, Влево, Вправо",
+          "durationMs": 120227,
+          "explicit": false,
+          "score": 0.794,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "137300017",
+      "title": "так по***",
+      "artists": [
+        "madk1d"
+      ],
+      "album": "sexyswag",
+      "version": null,
+      "durationMs": 108000,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/137300017",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 68%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "1dpHnn6eh4Pz55UproSdJv",
+          "spotifyUri": "spotify:track:1dpHnn6eh4Pz55UproSdJv",
+          "title": "так похуй",
+          "artists": [
+            "madk1d"
+          ],
+          "album": "sexyswag",
+          "durationMs": 108000,
+          "explicit": true,
+          "score": 0.68,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "137709368",
+      "title": "Браги два бидона",
+      "artists": [
+        "GORILLA GLU",
+        "LIL NAKU"
+      ],
+      "album": "Браги два бидона",
+      "version": null,
+      "durationMs": 148080,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/137709368",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 75%: точное название; другие исполнители; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "0dUSYynpQkugfJ6Ic4LVKU",
+          "spotifyUri": "spotify:track:0dUSYynpQkugfJ6Ic4LVKU",
+          "title": "Браги два бидона",
+          "artists": [
+            "GORILLA GLUE",
+            "LIL NAKUR"
+          ],
+          "album": "Браги два бидона",
+          "durationMs": 148084,
+          "explicit": true,
+          "score": 0.753,
+          "versionConflict": false,
+          "reason": "точное название; другие исполнители; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "137804024",
+      "title": "С*кси Брюнетка",
+      "artists": [
+        "!nnoluvv"
+      ],
+      "album": "EUPHORIA",
+      "version": null,
+      "durationMs": 93020,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/137804024",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 64%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "3eWve0k5sdBouJTlmTzVL4",
+          "spotifyUri": "spotify:track:3eWve0k5sdBouJTlmTzVL4",
+          "title": "Секси брюнетка",
+          "artists": [
+            "!nnoluvv"
+          ],
+          "album": "EUPHORIA",
+          "durationMs": 93020,
+          "explicit": true,
+          "score": 0.64,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "4DEfSOuRPSGHHeKexAi2q9",
+          "spotifyUri": "spotify:track:4DEfSOuRPSGHHeKexAi2q9",
+          "title": "Секси Брюнетка",
+          "artists": [
+            "!nnoluvv"
+          ],
+          "album": "Секси Брюнетка",
+          "durationMs": 93020,
+          "explicit": true,
+          "score": 0.64,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "137950219",
+      "title": "Жаман",
+      "artists": [
+        "Santiz"
+      ],
+      "album": "Былое 2013/2017",
+      "version": null,
+      "durationMs": 117490,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/137950219",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 60%: точное название; исполнители совпадают; Δt=33с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "3rwJL1D7vsd1HfpzeWb4iZ",
+          "spotifyUri": "spotify:track:3rwJL1D7vsd1HfpzeWb4iZ",
+          "title": "Жаман",
+          "artists": [
+            "Santiz"
+          ],
+          "album": "Былое 2013/2017",
+          "durationMs": 150778,
+          "explicit": false,
+          "score": 0.6,
+          "versionConflict": false,
+          "reason": "точное название; исполнители совпадают; Δt=33с"
+        },
+        {
+          "spotifyTrackId": "436AkrhXsfpHuN2o1ncjmE",
+          "spotifyUri": "spotify:track:436AkrhXsfpHuN2o1ncjmE",
+          "title": "Нимфоманка",
+          "artists": [
+            "Santiz"
+          ],
+          "album": "Нимфоманка",
+          "durationMs": 124581,
+          "explicit": true,
+          "score": 0.42,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=7с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "138412039",
+      "title": "Футфетиш",
+      "artists": [
+        "OG Buda",
+        "МС Кальмар"
+      ],
+      "album": "Для Своих",
+      "version": null,
+      "durationMs": 126860,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/138412039",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 88%: точное название; частичные исполнители; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "15T0qnFOT4OJxjuV02ltfR",
+          "spotifyUri": "spotify:track:15T0qnFOT4OJxjuV02ltfR",
+          "title": "Футфетиш",
+          "artists": [
+            "OG Buda",
+            "MC Кальмар"
+          ],
+          "album": "Для Своих",
+          "durationMs": 126867,
+          "explicit": true,
+          "score": 0.877,
+          "versionConflict": false,
+          "reason": "точное название; частичные исполнители; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "138413377",
+      "title": "metallica",
+      "artists": [
+        "Kai Angel"
+      ],
+      "album": "ANGEL MAY CRY 2",
+      "version": null,
+      "durationMs": 125920,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/138413377",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 52%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "4BVgKn6ubgRNcBqcxiO02B",
+          "spotifyUri": "spotify:track:4BVgKn6ubgRNcBqcxiO02B",
+          "title": "scream!",
+          "artists": [
+            "Kai Angel"
+          ],
+          "album": "ANGEL MAY CRY 2",
+          "durationMs": 125922,
+          "explicit": true,
+          "score": 0.52,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "138891428",
+      "title": "JUICE",
+      "artists": [
+        "CODE80"
+      ],
+      "album": "HELLO",
+      "version": null,
+      "durationMs": 188890,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/138891428",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 85%: точное название; исполнители совпадают; Δt=27с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "2tqjezmOdROaZHPD5pRYRc",
+          "spotifyUri": "spotify:track:2tqjezmOdROaZHPD5pRYRc",
+          "title": "JUICE",
+          "artists": [
+            "CODE80"
+          ],
+          "album": "HELLO",
+          "durationMs": 162028,
+          "explicit": true,
+          "score": 0.85,
+          "versionConflict": false,
+          "reason": "точное название; исполнители совпадают; Δt=27с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "138899089",
+      "title": "дядя валера (prod. by burning vostok)",
+      "artists": [
+        "sqftyboy"
+      ],
+      "album": "весеннее обострение",
+      "version": null,
+      "durationMs": 141320,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/138899089",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 68%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "2bbslf1ivGpb3ZlM9ZzXkS",
+          "spotifyUri": "spotify:track:2bbslf1ivGpb3ZlM9ZzXkS",
+          "title": "дядя валера",
+          "artists": [
+            "sqftyboy"
+          ],
+          "album": "весеннее обострение",
+          "durationMs": 141320,
+          "explicit": true,
+          "score": 0.68,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "139671870",
+      "title": "Тампоны!",
+      "artists": [
+        "КруЭлла"
+      ],
+      "album": "Для Алёны",
+      "version": "Приличная версия",
+      "durationMs": 174720,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/139671870",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 68%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "5MV13eGXwaqyP7DEBUogZV",
+          "spotifyUri": "spotify:track:5MV13eGXwaqyP7DEBUogZV",
+          "title": "Тампоны! (Приличная версия)",
+          "artists": [
+            "КруЭлла"
+          ],
+          "album": "Для Алёны",
+          "durationMs": 174720,
+          "explicit": false,
+          "score": 0.68,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "4ABxq2ihMCKM9WZGp98bRy",
+          "spotifyUri": "spotify:track:4ABxq2ihMCKM9WZGp98bRy",
+          "title": "Тампоны! (Караоке версия)",
+          "artists": [
+            "КруЭлла"
+          ],
+          "album": "Для Алёны",
+          "durationMs": 174720,
+          "explicit": false,
+          "score": 0.68,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "143576327",
+      "title": "Трэпим Утром",
+      "artists": [
+        "GORILLA GLU",
+        "LIL NAKU"
+      ],
+      "album": "ТРЭПЬ ИЛИ УМРИ",
+      "version": "Prod. by !creators",
+      "durationMs": 222660,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/143576327",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 75%: точное название; другие исполнители; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "3c0JFgNnP1JoQGz7GgQYJr",
+          "spotifyUri": "spotify:track:3c0JFgNnP1JoQGz7GgQYJr",
+          "title": "Трэпим Утром",
+          "artists": [
+            "GORILLA GLUE",
+            "LIL NAKUR"
+          ],
+          "album": "ТРЭПЬ ИЛИ УМРИ",
+          "durationMs": 222660,
+          "explicit": true,
+          "score": 0.753,
+          "versionConflict": false,
+          "reason": "точное название; другие исполнители; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "143576329",
+      "title": "Зомби Апокалипсис",
+      "artists": [
+        "GORILLA GLU",
+        "LIL NAKU"
+      ],
+      "album": "ТРЭПЬ ИЛИ УМРИ",
+      "version": "Prod. by@dugginmyblood, cxldie!",
+      "durationMs": 163570,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/143576329",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 75%: точное название; другие исполнители; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "7be2NQlIk1wY4Jwq9sjc7E",
+          "spotifyUri": "spotify:track:7be2NQlIk1wY4Jwq9sjc7E",
+          "title": "Зомби Апокалипсис",
+          "artists": [
+            "GORILLA GLUE",
+            "LIL NAKUR"
+          ],
+          "album": "ТРЭПЬ ИЛИ УМРИ",
+          "durationMs": 163575,
+          "explicit": true,
+          "score": 0.753,
+          "versionConflict": false,
+          "reason": "точное название; другие исполнители; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "4Uyo50Aii7zBknoeqQP7vl",
+          "spotifyUri": "spotify:track:4Uyo50Aii7zBknoeqQP7vl",
+          "title": "Зомби апокалипсис",
+          "artists": [
+            "СЕРЕГА ПИРАТ",
+            "qeqoqeq"
+          ],
+          "album": "Зомби апокалипсис",
+          "durationMs": 163663,
+          "explicit": false,
+          "score": 0.63,
+          "versionConflict": false,
+          "reason": "точное название; другие исполнители; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "144530503",
+      "title": "Ау",
+      "artists": [
+        "10AGE",
+        "Ramil'"
+      ],
+      "album": "Ау",
+      "version": null,
+      "durationMs": 180880,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/144530503",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 88%: точное название; частичные исполнители; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "7tNtu7oiwdiBSiUSdGHoqP",
+          "spotifyUri": "spotify:track:7tNtu7oiwdiBSiUSdGHoqP",
+          "title": "Ау",
+          "artists": [
+            "10AGE"
+          ],
+          "album": "Ау",
+          "durationMs": 180821,
+          "explicit": false,
+          "score": 0.88,
+          "versionConflict": false,
+          "reason": "точное название; частичные исполнители; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "2RvtAIuFX1YfnWZoTap2up",
+          "spotifyUri": "spotify:track:2RvtAIuFX1YfnWZoTap2up",
+          "title": "Ау (мне без тебя никак)",
+          "artists": [
+            "10AGE",
+            "Ramil'"
+          ],
+          "album": "Ау (мне без тебя никак)",
+          "durationMs": 180889,
+          "explicit": false,
+          "score": 0.616,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "2gBpbE0zFIR4Rj84hGkVJU",
+          "spotifyUri": "spotify:track:2gBpbE0zFIR4Rj84hGkVJU",
+          "title": "Нету интереса",
+          "artists": [
+            "10AGE"
+          ],
+          "album": "Нету интереса",
+          "durationMs": 184812,
+          "explicit": false,
+          "score": 0.4,
+          "versionConflict": false,
+          "reason": "слабое название; частичные исполнители; Δt=4с"
+        },
+        {
+          "spotifyTrackId": "4rDnxyuORicsnC47YekziV",
+          "spotifyUri": "spotify:track:4rDnxyuORicsnC47YekziV",
+          "title": "Так нужно",
+          "artists": [
+            "10AGE"
+          ],
+          "album": "Так нужно",
+          "durationMs": 184363,
+          "explicit": false,
+          "score": 0.4,
+          "versionConflict": false,
+          "reason": "слабое название; частичные исполнители; Δt=3с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "144622062",
+      "title": "скидка",
+      "artists": [
+        "тёмный принц"
+      ],
+      "album": "скидка",
+      "version": null,
+      "durationMs": 88730,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/144622062",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 52%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "6oQ3B198ElQsJD2YZDIRkX",
+          "spotifyUri": "spotify:track:6oQ3B198ElQsJD2YZDIRkX",
+          "title": "овердоз",
+          "artists": [
+            "тёмный принц"
+          ],
+          "album": "овердоз",
+          "durationMs": 88742,
+          "explicit": true,
+          "score": 0.52,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "5G5ZFwQ5taSfe4y435fo4F",
+          "spotifyUri": "spotify:track:5G5ZFwQ5taSfe4y435fo4F",
+          "title": "парфюм",
+          "artists": [
+            "тёмный принц"
+          ],
+          "album": "MILITANTUM",
+          "durationMs": 97333,
+          "explicit": true,
+          "score": 0.42,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=9с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "145536342",
+      "title": "Я ЛЮБЛЮ",
+      "artists": [
+        "Heronwater"
+      ],
+      "album": "1000 BARS",
+      "version": "Prod. by Gredy, sleep",
+      "durationMs": 126790,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/145536342",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 42%: слабое название; исполнители совпадают; Δt=8с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "3IAs0IwZaLtCrYk45Bsp6t",
+          "spotifyUri": "spotify:track:3IAs0IwZaLtCrYk45Bsp6t",
+          "title": "BRRR",
+          "artists": [
+            "Heronwater"
+          ],
+          "album": "19 SUMMER NIGHTS",
+          "durationMs": 134918,
+          "explicit": true,
+          "score": 0.42,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=8с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "145749448",
+      "title": "К****н  2025",
+      "artists": [
+        "Не будите спящих"
+      ],
+      "album": "К****н  2025",
+      "version": "Remastered",
+      "durationMs": 226920,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/145749448",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 52%: слабое название; исполнители совпадают; Δt=0с; remaster)",
+      "candidates": [
+        {
+          "spotifyTrackId": "1sKew3TSGT1Pj9QccYdW2N",
+          "spotifyUri": "spotify:track:1sKew3TSGT1Pj9QccYdW2N",
+          "title": "Кокаин (2025 ремастиринг)",
+          "artists": [
+            "Не будите спящих"
+          ],
+          "album": "Кокаин (2025 ремастиринг)",
+          "durationMs": 226924,
+          "explicit": false,
+          "score": 0.516,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с; remaster"
+        },
+        {
+          "spotifyTrackId": "67HNa65y6RRMffGxf53ew9",
+          "spotifyUri": "spotify:track:67HNa65y6RRMffGxf53ew9",
+          "title": "Кокаин",
+          "artists": [
+            "Не будите спящих"
+          ],
+          "album": "Лучшее",
+          "durationMs": 226924,
+          "explicit": false,
+          "score": 0.42,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с; remaster"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "146446626",
+      "title": "Сделал себя сам",
+      "artists": [
+        "mapt0v"
+      ],
+      "album": "Сделал себя сам",
+      "version": null,
+      "durationMs": 89880,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/146446626",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 85%: точное название; исполнители совпадают; Δt=24с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "1P6jXAwn3sYOoPynmQ093V",
+          "spotifyUri": "spotify:track:1P6jXAwn3sYOoPynmQ093V",
+          "title": "сделал себя сам",
+          "artists": [
+            "mapt0v"
+          ],
+          "album": "metsuki sutemi",
+          "durationMs": 66067,
+          "explicit": true,
+          "score": 0.85,
+          "versionConflict": false,
+          "reason": "точное название; исполнители совпадают; Δt=24с"
+        },
+        {
+          "spotifyTrackId": "4YfWMQ0M3FYOh71etUTmO7",
+          "spotifyUri": "spotify:track:4YfWMQ0M3FYOh71etUTmO7",
+          "title": "фенибут 2.0",
+          "artists": [
+            "mapt0v"
+          ],
+          "album": "фенибут 2.0",
+          "durationMs": 89879,
+          "explicit": true,
+          "score": 0.52,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "148716901",
+      "title": "На красном (Диана)",
+      "artists": [
+        "Платина"
+      ],
+      "album": "На красном (Диана)",
+      "version": null,
+      "durationMs": 126150,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/148716901",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 76%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "4KpbZvQGEcSj2Dqxn7zGsA",
+          "spotifyUri": "spotify:track:4KpbZvQGEcSj2Dqxn7zGsA",
+          "title": "На Грязном (Диана)",
+          "artists": [
+            "Платина"
+          ],
+          "album": "Sosa Muzik",
+          "durationMs": 126154,
+          "explicit": true,
+          "score": 0.76,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "6t1ODAVbCVRQas6OyaGXQP",
+          "spotifyUri": "spotify:track:6t1ODAVbCVRQas6OyaGXQP",
+          "title": "На грязном (Диана)",
+          "artists": [
+            "Платина"
+          ],
+          "album": "На грязном (Диана)",
+          "durationMs": 126162,
+          "explicit": true,
+          "score": 0.76,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "148716953",
+      "title": "О***** Круг",
+      "artists": [
+        "Платина"
+      ],
+      "album": "О***** Круг",
+      "version": null,
+      "durationMs": 160390,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/148716953",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 68%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "13ivIwLlmicg1YnfBPZkna",
+          "spotifyUri": "spotify:track:13ivIwLlmicg1YnfBPZkna",
+          "title": "Опиаты Круг",
+          "artists": [
+            "Платина"
+          ],
+          "album": "Опиаты Круг",
+          "durationMs": 160392,
+          "explicit": true,
+          "score": 0.68,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "148716984",
+      "title": "Как первый раз",
+      "artists": [
+        "Платина"
+      ],
+      "album": "О***** Круг",
+      "version": null,
+      "durationMs": 183700,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/148716984",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 88%: похожее название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "62EKdRsEvuJ0FQOmvrkgLB",
+          "spotifyUri": "spotify:track:62EKdRsEvuJ0FQOmvrkgLB",
+          "title": "Как в первый раз",
+          "artists": [
+            "Платина"
+          ],
+          "album": "Опиаты Круг",
+          "durationMs": 183703,
+          "explicit": true,
+          "score": 0.88,
+          "versionConflict": false,
+          "reason": "похожее название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "148716988",
+      "title": "На красном (Диана)",
+      "artists": [
+        "Платина"
+      ],
+      "album": "Sosa Muzik",
+      "version": null,
+      "durationMs": 126150,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/148716988",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 76%: слабое название; исполнители совпадают; Δt=0с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "4KpbZvQGEcSj2Dqxn7zGsA",
+          "spotifyUri": "spotify:track:4KpbZvQGEcSj2Dqxn7zGsA",
+          "title": "На Грязном (Диана)",
+          "artists": [
+            "Платина"
+          ],
+          "album": "Sosa Muzik",
+          "durationMs": 126154,
+          "explicit": true,
+          "score": 0.76,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        },
+        {
+          "spotifyTrackId": "6t1ODAVbCVRQas6OyaGXQP",
+          "spotifyUri": "spotify:track:6t1ODAVbCVRQas6OyaGXQP",
+          "title": "На грязном (Диана)",
+          "artists": [
+            "Платина"
+          ],
+          "album": "На грязном (Диана)",
+          "durationMs": 126162,
+          "explicit": true,
+          "score": 0.76,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=0с"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "149446018",
+      "title": "Сонный паралич",
+      "artists": [
+        "Нефиг делать",
+        "Автостопом по фазе сна"
+      ],
+      "album": null,
+      "version": null,
+      "durationMs": null,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/149446018",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 73%: точное название; частичные исполнители)",
+      "candidates": [
+        {
+          "spotifyTrackId": "5NrLWnCS0ri9QcdHOR9mn6",
+          "spotifyUri": "spotify:track:5NrLWnCS0ri9QcdHOR9mn6",
+          "title": "Сонный паралич",
+          "artists": [
+            "Автостопом по фазе сна"
+          ],
+          "album": "Опианариум",
+          "durationMs": 122043,
+          "explicit": true,
+          "score": 0.73,
+          "versionConflict": false,
+          "reason": "точное название; частичные исполнители"
+        },
+        {
+          "spotifyTrackId": "742BJTg7pIPAySGviqqmqX",
+          "spotifyUri": "spotify:track:742BJTg7pIPAySGviqqmqX",
+          "title": "Сонный паралич",
+          "artists": [
+            "my drug addiction"
+          ],
+          "album": "Сонный паралич",
+          "durationMs": 201743,
+          "explicit": false,
+          "score": 0.48,
+          "versionConflict": false,
+          "reason": "точное название; другие исполнители"
+        },
+        {
+          "spotifyTrackId": "6EmmiH2DXrmJyDckHPuqdl",
+          "spotifyUri": "spotify:track:6EmmiH2DXrmJyDckHPuqdl",
+          "title": "Сонный паралич",
+          "artists": [
+            "Хватит паясничать"
+          ],
+          "album": "Мы назовём альбом одним словом, потому что краткость – сестра таланта!",
+          "durationMs": 177024,
+          "explicit": false,
+          "score": 0.48,
+          "versionConflict": false,
+          "reason": "точное название; другие исполнители"
+        }
+      ]
+    },
+    {
+      "yandexTrackId": "150988063",
+      "title": "Sad Girl X",
+      "artists": [
+        "Sati Akura"
+      ],
+      "album": "Sad Girl X",
+      "version": null,
+      "durationMs": 191460,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/150988063",
+      "origin": "ym-liberty-db",
+      "status": "ambiguous",
+      "reason": "Неоднозначное совпадение (топ 68%: слабое название; исполнители совпадают; Δt=2с)",
+      "candidates": [
+        {
+          "spotifyTrackId": "2Sm5a0hbh1ZIutPegtMeKX",
+          "spotifyUri": "spotify:track:2Sm5a0hbh1ZIutPegtMeKX",
+          "title": "Sad Girl Sex - Russian ver.",
+          "artists": [
+            "Sati Akura"
+          ],
+          "album": "Sad Girl Sex (Russian ver.)",
+          "durationMs": 189796,
+          "explicit": true,
+          "score": 0.68,
+          "versionConflict": false,
+          "reason": "слабое название; исполнители совпадают; Δt=2с"
+        }
+      ]
+    }
+  ],
+  "notFound": [
+    {
+      "yandexTrackId": "36879868",
+      "title": "Сквад",
+      "artists": [
+        "Kuznetsky Squad"
+      ],
+      "album": null,
+      "version": null,
+      "durationMs": null,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/36879868.mp3",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "42976442",
+      "title": "Почти всегда",
+      "artists": [
+        "Kuznetsky Squad"
+      ],
+      "album": null,
+      "version": null,
+      "durationMs": null,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/42976442.mp3",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "45468214",
+      "title": "Сид и Нэнси",
+      "artists": [
+        "Йорш"
+      ],
+      "album": "Добро и зло",
+      "version": null,
+      "durationMs": 177960,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/45468214.mp3",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "48591464",
+      "title": "Буду на чеку",
+      "artists": [
+        "N1NT3ND0",
+        "Ноггано"
+      ],
+      "album": "N1NT3ND0",
+      "version": null,
+      "durationMs": 185380,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/48591464.mp3",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "53838987",
+      "title": "На квартале",
+      "artists": [
+        "YUNG TRAPPA"
+      ],
+      "album": null,
+      "version": null,
+      "durationMs": null,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/53838987.mp3",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "84106658",
+      "title": "артем каче",
+      "artists": [
+        "Саша Скул"
+      ],
+      "album": null,
+      "version": null,
+      "durationMs": null,
+      "audioUrl": "https://huggingface.co/datasets/naloz/YMliberty/resolve/main/tracks/84106658.mp3",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "109779400",
+      "title": "Остановка",
+      "artists": [
+        "Voskresenskii"
+      ],
+      "album": "ЧИСТОГАН",
+      "version": "prod. by kreestabape",
+      "durationMs": 153000,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/109779400",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "110058012",
+      "title": "7Д",
+      "artists": [
+        "Ksenon",
+        "Бемон",
+        "Anny Lexx",
+        "osobenniy",
+        "Stephan Pie",
+        "Uker"
+      ],
+      "album": "7Д",
+      "version": null,
+      "durationMs": 187070,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/110058012",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "113964655",
+      "title": "кетаминовая",
+      "artists": [
+        "morphy"
+      ],
+      "album": "кетаминовая",
+      "version": null,
+      "durationMs": 93990,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/113964655",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "119946332",
+      "title": "Гимн Шпаны",
+      "artists": [
+        "Lida_stream",
+        "Kussia88",
+        "mafanya",
+        "derzko69",
+        "b3brina",
+        "Bramo"
+      ],
+      "album": "Гимн Шпаны",
+      "version": null,
+      "durationMs": 97970,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/119946332",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "123214892",
+      "title": "Ангел (Speed Up)",
+      "artists": [
+        "Юпи",
+        "FORTUNA 812"
+      ],
+      "album": "Ангел",
+      "version": null,
+      "durationMs": 126400,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/123214892",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "123214893",
+      "title": "Ангел (Slowed)",
+      "artists": [
+        "Юпи",
+        "FORTUNA 812"
+      ],
+      "album": "Ангел",
+      "version": null,
+      "durationMs": 168280,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/123214893",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "125523427",
+      "title": "ЛЮБИ МЕНЯ КАК",
+      "artists": [
+        "ТРОЕТОЧИЕ"
+      ],
+      "album": "ЛЮБИ МЕНЯ КАК",
+      "version": "prod. by honestly",
+      "durationMs": 156000,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/125523427",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "135581791",
+      "title": "Меф",
+      "artists": [
+        "Zqqwer",
+        "Hororof"
+      ],
+      "album": "Смертельный диагноз",
+      "version": null,
+      "durationMs": 110280,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/135581791",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "139083707",
+      "title": "Сказки",
+      "artists": [
+        "PLUWG"
+      ],
+      "album": "REHAB SPORT LEAGUE",
+      "version": "prod. by audio, greezkilla",
+      "durationMs": 103390,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/139083707",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "146446628",
+      "title": "Сделал себя сам (speed up)",
+      "artists": [
+        "mapt0v"
+      ],
+      "album": "Сделал себя сам",
+      "version": null,
+      "durationMs": 75300,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/146446628",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "146626890",
+      "title": "Уухуу",
+      "artists": [
+        "Пошлая Молли",
+        "VACÍO"
+      ],
+      "album": "Уухуу",
+      "version": null,
+      "durationMs": 137370,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/146626890",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    },
+    {
+      "yandexTrackId": "148421462",
+      "title": "водятся кошмары",
+      "artists": [
+        "rizza"
+      ],
+      "album": null,
+      "version": null,
+      "durationMs": null,
+      "audioUrl": "https://raw.githubusercontent.com/Hazzz895/FckCensorData/refs/heads/main/tracks/148421462",
+      "origin": "ym-liberty-db",
+      "status": "not_found",
+      "reason": "Совпадений в каталоге Spotify не найдено"
+    }
+  ],
+  "errors": []
+}
