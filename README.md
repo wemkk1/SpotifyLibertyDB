@@ -1,26 +1,31 @@
 # SpotifyLibertyDB
 
-Централизованная база проверенных сопоставлений **Spotify Track ID → источник оригинального аудио** (`schemaVersion: 2`, без сторонних YM/Yandex ID в рабочей базе) для расширения [SpotifyLiberty](https://github.com/wemkk1/SpotifyLiberty).
+Централизованная база проверенных сопоставлений **Spotify Track ID → оригинальное аудио + синхронизированный текст** для расширения **SpotifyLiberty** (Spicetify).
 
-## Статистика (`2026-12-11T20:13:19.943Z`)
+## Формат данных (schemaVersion: 2)
 
-| Показатель | Количество |
-|---|---|
-| Исходных записей при конвертации | 1508 |
-| Подтверждённых сопоставлений (исходных треков) | 1420 |
-| Активных проверенных Spotify Track ID в `list.json` | 1599 |
-| Неоднозначных кандидатов (`unmatched.json`) | 70 |
-| Не найдено в каталоге Spotify (`unmatched.json`) | 18 |
-| Ошибок обработки | 0 |
+- Рабочий индекс `list.json` использует **только проверенные 22-символьные Spotify Track ID** (без полей `yandexTrackId`).
+- Каждая запись содержит `spotifyTrackId`, `spotifyUri`, `title`, `artists`, `album`, `durationMs`, `audioUrl`, массив вариантов качества `sources[]`, опциональный синхронизированный текст `lyrics` (`.lrc`), происхождение `origin` и метаданные проверки `verification`.
+- Неоднозначные и ненайденные записи вынесены в отдельный файл `unmatched.json`.
 
-## Формат `list.json` (`schemaVersion: 2`)
+## Прямая ссылка для SpotifyLiberty
 
-- Основной индекс — `tracks["<spotifyTrackId>"]`.
-- Поле `sources` содержит массив доступных вариантов качества (`format`, `bitrateKbps`, `sampleRateHz`, `qualityTier`, `confirmed`). Параметры битрейта и частоты указываются только при фактической проверке заголовков; для непроверенных файлов `confirmed: false`.
-- Необязательное поле `lyrics` поддерживает `{ url, format: "lrc" | "json" | "text", offsetMs }` для текстов, синхронизированных с оригинальной записью.
-- Промежуточные ID исходных каталогов используются только на этапе конвертации (`scripts/convert-ym-db.mjs`) и не хранятся в рабочей базе.
+```
+https://raw.githubusercontent.com/wemkk1/SpotifyLibertyDB/main/list.json
+```
 
-## Атрибуция и лицензия
+## Статистика базы
 
-- Репозиторий содержит только метаданные и ссылки на источники аудио.
-- Атрибуция исходного каталога: [gagayhhad-tech/ym-liberty-db](https://github.com/gagayhhad-tech/ym-liberty-db) / [gagayhhad-tech/YandexMusicLiberty](https://github.com/gagayhhad-tech/YandexMusicLiberty) (MIT License).
+- **Активных проверенных Spotify Track ID:** 3611
+  - из `ym-liberty-db`: 1599
+  - добавлено уникальных из `FkCensorData` / `FckCensorData` (без дублей): +2012
+- **Записей с привязанным синхронизированным текстом (.lrc):** 1732
+- **Неоднозначных (в `unmatched.json`):** 140
+- **Ненайденных в Spotify (в `unmatched.json`):** 115
+
+## Источники и атрибуция
+
+Исходные каталоги аудиоссылок и текстов:
+- [gagayhhad-tech/ym-liberty-db](https://github.com/gagayhhad-tech/ym-liberty-db) (MIT License)
+- [fcensor-data/FkCensorData](https://github.com/fcensor-data/FkCensorData) (база проекта [S4YN3X/F_ckCensor](https://github.com/S4YN3X/F_ckCensor), MIT License)
+- [Hazzz895/FckCensorData](https://github.com/Hazzz895/FckCensorData) (база проекта [Hazzz895/FckCensor](https://github.com/Hazzz895/FckCensor), MIT License)
